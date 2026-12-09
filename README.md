@@ -73,5 +73,5 @@
 
 <div align="center">
   <p>💼 <strong>¿Buscás un perfil Senior Full Stack / Mobile para tu equipo o desarrollar un sistema a medida?</strong><br/>Conectemos por <a href="https://www.linkedin.com/in/juan-pablo-merino"><strong>LinkedIn</strong></a>.</p>
-  <img src="https://komarev.com/ghpvc/?username=Juampishh&label=Visitas+al+perfil&color=0A66C2&style=flat-square" alt="Visitas al perfil" />
+  <img src="[https://komarev.com/ghpvc/?username=Juampishh&label=Visitas+al+perfil&color=0A66C2&style=flat-square](https://www.linkedin.com/in/juan-pablo-merino-347b75218/)" alt="Visitas al perfil" />
 </div>
